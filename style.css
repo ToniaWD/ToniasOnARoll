@@ -1,0 +1,622 @@
+/* =========================================
+   BASIC PAGE SETTINGS
+========================================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #333333;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+h2 {
+    color: #57366F;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #57366F;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #E5D6EF;
+}
+
+
+/* =========================================
+   HEADERS AND FOOTER
+========================================= */
+
+header {
+    background-color: #F4EFF7;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #57366F;
+    margin-bottom: 5px;
+}
+
+footer {
+    background-color: #57366F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* =========================================
+   SHARED SECTIONS AND BUTTONS
+========================================= */
+
+.highlight,
+.info-card,
+.about-story,
+.about-ending,
+.menu-ending,
+.order-instructions,
+.selection-form,
+.allergen-section,
+.customer-section,
+.contact-card,
+.contact-hours,
+.contact-ending {
+    background-color: #F4EFF7;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.button,
+.map-link,
+.contact-order-link {
+    display: inline-block;
+    background-color: #57366F;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.button:hover,
+.map-link:hover,
+.contact-order-link:hover {
+    background-color: #80609A;
+}
+
+
+/* =========================================
+   HOME PAGE
+========================================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 35px 0;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero img {
+    width: 45%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.info-card {
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   ABOUT PAGE
+========================================= */
+
+.about-header,
+.menu-header,
+.order-header {
+    background-color: #F4EFF7;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.about-header h1,
+.menu-header h1,
+.order-header h1 {
+    color: #57366F;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.about-header p,
+.menu-header p,
+.order-header p {
+    color: #555555;
+}
+
+/* Meet Tonia */
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 30px 0;
+}
+
+.about-section img {
+    width: 40%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+/* Business history */
+
+.about-story {
+    margin-bottom: 30px;
+    padding: 25px;
+}
+
+.about-story img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Dessert story cards */
+
+.dessert-story-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #F4EFF7;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.dessert-story-card img {
+    width: 180px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* About page ending */
+
+.about-ending {
+    text-align: center;
+    padding: 35px 20px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   MENU PAGE
+========================================= */
+
+.menu-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.menu-intro img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Dessert grid */
+
+.dessert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 25px 0;
+}
+
+/* Individual dessert cards */
+
+.menu-card {
+    background-color: #F4EFF7;
+    border: 1px solid #E5DCEB;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.menu-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-card-content {
+    padding: 18px;
+}
+
+.menu-card h3 {
+    color: #57366F;
+    margin-top: 0;
+}
+
+.menu-card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Menu section headings */
+
+.menu-section-title {
+    color: #57366F;
+    border-bottom: 2px solid #80609A;
+    padding-bottom: 10px;
+    margin-top: 35px;
+}
+
+.menu-ending {
+    text-align: center;
+    padding: 35px 20px;
+    margin: 35px 0;
+}
+
+
+/* =========================================
+   HOW-TO-ORDER PAGE
+========================================= */
+
+.order-header h1 {
+    font-size: 32px;
+}
+
+.order-selection {
+    margin-bottom: 35px;
+}
+
+.selection-form {
+    padding: 25px;
+}
+
+/* Form labels */
+
+.selection-form label,
+.customer-section label {
+    display: block;
+    font-weight: bold;
+    color: #57366F;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* Form fields */
+
+.selection-form select,
+.selection-form input,
+.customer-section input,
+.customer-section textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C8B8D3;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Focus appearance */
+
+.selection-form select:focus,
+.selection-form input:focus,
+.customer-section input:focus,
+.customer-section textarea:focus {
+    outline: 2px solid #80609A;
+    border-color: #57366F;
+}
+
+.customer-section textarea {
+    resize: vertical;
+}
+
+/* Shopping cart */
+
+.cart-section {
+    margin: 35px 0;
+}
+
+.cart-item {
+    background-color: #F4EFF7;
+    border: 1px solid #E5DCEB;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.cart-item h3 {
+    color: #57366F;
+}
+
+.cart-total {
+    background-color: #57366F;
+    color: white;
+    padding: 15px;
+    text-align: right;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Remove item button */
+
+.remove-button {
+    background-color: #80609A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.remove-button:hover {
+    background-color: #57366F;
+}
+
+/* Allergen information */
+
+.allergen-section {
+    border-left: 5px solid #80609A;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+.allergen-warning {
+    font-weight: bold;
+    color: #57366F;
+}
+
+/* Customer information */
+
+.customer-section {
+    padding: 25px;
+    margin-bottom: 35px;
+}
+
+/* Customer acknowledgments */
+
+.allergen-checkbox,
+.pickup-checkbox,
+.payment-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* Checkbox appearance */
+
+.allergen-checkbox input,
+.pickup-checkbox input,
+.payment-checkbox input {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    margin: 4px 0 0;
+    cursor: pointer;
+}
+
+/* Acknowledgment text */
+
+.allergen-checkbox label,
+.pickup-checkbox label,
+.payment-checkbox label {
+    display: block;
+    flex: 1;
+    margin: 0;
+    color: #57366F;
+    font-weight: bold;
+    text-align: left;
+    line-height: 1.5;
+}
+
+/* Email status */
+
+#email-status {
+    color: #57366F;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   CONTACT PAGE
+========================================= */
+
+.contact-header {
+    background-color: #57366F;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact-header h1 {
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    font-size: 18px;
+}
+
+/* Contact information cards */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+.contact-card {
+    text-align: center;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.contact-card h2 {
+    color: #57366F;
+}
+
+.contact-card a {
+    color: #80609A;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+/* Contact hours */
+
+.contact-hours {
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-hours ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-hours li {
+    padding: 5px;
+}
+
+/* Map section */
+
+.contact-map {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Contact page ending */
+
+.contact-ending {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact-ending h2 {
+    color: #57366F;
+}
+
+
+/* =========================================
+   MOBILE DISPLAY
+========================================= */
+
+/* Tablets and smaller screens */
+
+@media (max-width: 800px) {
+    .dessert-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Phones */
+
+@media (max-width: 650px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .hero,
+    .about-section,
+    .dessert-story-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img,
+    .about-section img {
+        width: 100%;
+    }
+
+    .dessert-story-card img {
+        width: 100%;
+        height: auto;
+        max-height: 250px;
+    }
+
+    .selection-form,
+    .customer-section,
+    .order-instructions,
+    .allergen-section {
+        padding: 18px;
+    }
+
+    .cart-total {
+        text-align: center;
+    }
+}
+
+/* Small phones */
+
+@media (max-width: 550px) {
+    .dessert-grid {
+        grid-template-columns: 1fr;
+    }
+}
